@@ -33,7 +33,7 @@ These checks monitor your software and network configuration for an instance.
 # To practice creating customer metrics
 
 ## How to install Ram and Disk metrics in Ubuntu (custom metrics)
-http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/mon-scripts.html
+> http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/mon-scripts.html
 http://docs.aws.amazon.com/AmazonCloudWatch/latest/APIReference/API_PutMetricData.html
 
 sudo apt-get update
@@ -52,18 +52,18 @@ cd aws-scripts-mon
     * cloudwatch:ListMetrics 
     * ec2:DescribeTags 
 
-## To perform a simple test run without posting data to CloudWatch
+### To perform a simple test run without posting data to CloudWatch
 > ./mon-put-instance-data.pl --mem-util --verify --verbose
 
-## To collect all available memory metrics and send them to CloudWatch
+### To collect all available memory metrics and send them to CloudWatch
 > ./mon-put-instance-data.pl --mem-util --mem-used-incl-cache-buff --mem-used --mem-avail
 
-## To set a cron schedule for metrics reported to CloudWatch
+### To set a cron schedule for metrics reported to CloudWatch
 > crontab -e 
 > */5 * * * * ~/aws-scripts-mon/mon-put-instance-data.pl --mem-used-incl-cache-buff --mem-util --disk-space-util --disk-path=/ --from-cron
 
-# To collect aggregated metrics for an Auto Scaling group and send them to Amazon CloudWatch without reporting individual instance metrics
+### To collect aggregated metrics for an Auto Scaling group and send them to Amazon CloudWatch without reporting individual instance metrics
 > ./mon-put-instance-data.pl --mem-util --mem-used --mem-avail --auto-scaling=only
 
-# To collect aggregated metrics for instance type, AMI ID and region, and send them to Amazon CloudWatch without reporting individual instance metrics
+### To collect aggregated metrics for instance type, AMI ID and region, and send them to Amazon CloudWatch without reporting individual instance metrics
 > ./mon-put-instance-data.pl --mem-util --mem-used --mem-avail --aggregated=only
