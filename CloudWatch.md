@@ -4,11 +4,13 @@
 * Disk
 * Status Check
 
+
 # Log Retention
 
 * By Default - 2 weeks
 * You can retrieve data older than 2 weeks using the GetMetricStatistics API or third party tools offered by AWS partners.
 * You can rerieve data from any terminated EC2 or ELB instance for up to 2 weeks after it has been terminated.
+
 
 # Status Checks
 
@@ -20,11 +22,13 @@ These checks monitor the AWS systems required for an instance and ensure they ar
 ### VM level checks
 These checks monitor your software and network configuration for an instance.
 
+
 # Exam Tips:
 
 * RAM Utilization is a custom metric.
 * By default EC2 Monitoring is 5 minutes.  Enabling detailed monitoring changes monitoring to 1 minute intervals.
 * For customer metrics the lowest granularity setting is 1 minute.
+
 
 # To practice creating customer metrics
 
