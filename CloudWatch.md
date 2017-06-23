@@ -13,7 +13,7 @@
 # Status Checks
 
 ## System Status Checks 
-### Physical Host level checks)
+### Physical Host level checks
 These checks monitor the AWS systems required for an instance and ensure they are functioning properly.
 
 ## Instance Status Checks 
