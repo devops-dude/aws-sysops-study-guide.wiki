@@ -1,8 +1,8 @@
 # EBS Volume Types
 
 ## Exam things to know
-  * GP2 - Max volume size 16,385GiB
-  * Max IOPS of 10,000 total.  After this you need to upgrade to io1.
+  * GP2 - Max volume size 16,385GiB (16 Terrabytes)
+  * Max IOPS of 10,000 total.  If you need more you need to upgrade to IOPS (io1).
 
 ## General Purpose (SSD) gp2
   * Most workloads
@@ -10,6 +10,7 @@
   * Virtual desktops
   * Low-latency apps
   * Dev and test environments
+  * Max IOPS at 10,000
 ## Provisioned IOPS (SSD) io1
   * Critical business apps that sustain more than 10,000 IOPS or 160MiB/s of throughput.
   * Large database workloads.
@@ -23,6 +24,10 @@
   * Large data infrequently accessed.
   * When lowest storage cost is important.
   * Cannot be boot volume.
+
+# Pre-Warming EBS Volumes
+  * New Volumes do not need to be initialized (formerly known as pre-warming) any longer.
+  * Volumes restored from snapshots need to be pre-warmed.  You can do this by reading all blocks of data before using the new volume.
 
 # Monitoring EBS
 
