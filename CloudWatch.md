@@ -16,7 +16,9 @@
 * By default EC2 Monitoring is 5 minutes.  Enabling detailed monitoring changes monitoring to 1 minute intervals.
 * For customer metrics the lowest granularity setting is 1 minute.
 
-# How to install Ram and Disk metrics in Ubuntu (custom metrics)
+# To practice creating customer metrics
+
+## How to install Ram and Disk metrics in Ubuntu (custom metrics)
 http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/mon-scripts.html
 http://docs.aws.amazon.com/AmazonCloudWatch/latest/APIReference/API_PutMetricData.html
 
