@@ -15,12 +15,10 @@
 # Status Checks
 
 ## System Status Checks 
-### Physical Host level checks
-These checks monitor the AWS systems required for an instance and ensure they are functioning properly.  To resolve system issues stop and start the VM.  It will relaunch on a new physical host.
+These checks monitor the **Physical** AWS systems required for an instance and ensure they are functioning properly.  To resolve system issues stop and start the VM.  It will relaunch on a new physical host.
 
 ## Instance Status Checks 
-### VM level checks
-These checks monitor your software and network configuration for an instance.
+These checks monitor **VM** software and network configuration for an instance.
 
 
 # Exam Tips:
