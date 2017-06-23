@@ -7,7 +7,8 @@
 # Log Retention
 
 Default - 2 weeks
-You can retrieve data older than 2 weeks using the GetMetricStatistics API or third party tools offered by AWS partners.
+* You can retrieve data older than 2 weeks using the GetMetricStatistics API or third party tools offered by AWS partners.
+- You can rerieve data from any terminated EC2 or ELB instance for up to 2 weeks after it has been terminated.
 
 # Exam Tips:
 
