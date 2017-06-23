@@ -1,1 +1,1 @@
-Welcome to the aws-sysops-study-guide wiki!
+Below are AWS study topics for this guide:
