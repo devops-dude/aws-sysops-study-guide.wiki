@@ -32,20 +32,20 @@ These checks monitor your software and network configuration for an instance.
 
 # To practice creating customer metrics
 
-## How to install Ram and Disk metrics in Ubuntu (custom metrics)
-> http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/mon-scripts.html
+# How to install Ram and Disk metrics in Ubuntu (custom metrics)
+http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/mon-scripts.html
 http://docs.aws.amazon.com/AmazonCloudWatch/latest/APIReference/API_PutMetricData.html
 
-sudo apt-get update
-sudo apt-get install -y unzip
-sudo apt-get install -y libwww-perl libdatetime-perl
+> sudo apt-get update
+> sudo apt-get install -y unzip
+> sudo apt-get install -y libwww-perl libdatetime-perl
 
-curl http://aws-cloudwatch.s3.amazonaws.com/downloads/CloudWatchMonitoringScripts-1.2.1.zip -O
-unzip CloudWatchMonitoringScripts-1.2.1.zip
-rm CloudWatchMonitoringScripts-1.2.1.zip
-cd aws-scripts-mon
+> curl http://aws-cloudwatch.s3.amazonaws.com/downloads/CloudWatchMonitoringScripts-1.2.1.zip -O
+> unzip CloudWatchMonitoringScripts-1.2.1.zip
+> rm CloudWatchMonitoringScripts-1.2.1.zip
+> cd aws-scripts-mon
 
-## IAM Role:
+## IAM Role requirements:
 
     * cloudwatch:PutMetricData 
     * cloudwatch:GetMetricStatistics 
