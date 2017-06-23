@@ -10,6 +10,13 @@
 * You can retrieve data older than 2 weeks using the GetMetricStatistics API or third party tools offered by AWS partners.
 * You can rerieve data from any terminated EC2 or ELB instance for up to 2 weeks after it has been terminated.
 
+# Status Checks
+
+## System Status Checks (AWS internal bare metal checks of physical machine)
+These checks monitor the AWS systems required for an instance and ensure they are functioning properly.
+## Instance Status Checks (VM checks)
+These checks monitor your software and network configuration for an instance.
+
 # Exam Tips:
 
 * RAM Utilization is a custom metric.
