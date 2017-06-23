@@ -31,6 +31,11 @@
 
 Review - http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html
 
-# Monitoring EBS
-
-# Modifying EBS
+# EBS CloudWatch Metrics
+  * VolumeReadBytes / VolumeWriteBytes - Info on I/O ops in a specified period of time.
+    * Sum - total number of bytes transferred.
+    * Average - Avg size of each I/O op during a time period.
+  * VolumeReadOps / VolumeWriteOps - Total number of I/O ops in a specified period of time.
+    * Note - Divide this total by number of secs in that time period to get IOPS per second.
+  * VolumeTotalReadTime / VolumeTotalWriteTime - 
+  * VolumeIdleTime
