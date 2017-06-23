@@ -30,9 +30,7 @@ These checks monitor your software and network configuration for an instance.
 * For customer metrics the lowest granularity setting is 1 minute.
 
 
-# To practice creating customer metrics
-
-# How to install Ram and Disk metrics in Ubuntu (custom metrics)
+# Practice - Install Ram and Disk metrics in Ubuntu (custom metrics)
 http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/mon-scripts.html
 http://docs.aws.amazon.com/AmazonCloudWatch/latest/APIReference/API_PutMetricData.html
 
