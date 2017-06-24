@@ -4,6 +4,8 @@
 * Disk
 * Status Check
 
+* Memory checks are non-standard custom checks and not host level metrics.
+
 
 # Log Retention
 
