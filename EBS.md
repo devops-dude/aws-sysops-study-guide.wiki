@@ -43,5 +43,5 @@ Review - http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html
 ---  
   * **VolumeIdleTime** - Total number of seconds in a period of time when no read or write ops were submitted.
 ---
-    ** NOTE - IMPORTANT EXAM KNOWLEDGE     
+     NOTE - IMPORTANT EXAM KNOWLEDGE     
   * **VolumeQueueLength** - Number of read and write op requests waiting to be completed for a specific time.  If this number is increasing it is a sign of high IOPS and you know to increase them.
