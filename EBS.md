@@ -1,8 +1,9 @@
 # EBS Volume Types
 
-## Exam things to know
+## Important Exam things to know
   * GP2 - Max volume size 16,385GiB (16 Terrabytes)
   * Max IOPS of 10,000 total.  If you need more you need to upgrade to IOPS (io1).
+  * VolumeQueueLength - Scroll Down.
 
 ## General Purpose (SSD) gp2
   * Most workloads
