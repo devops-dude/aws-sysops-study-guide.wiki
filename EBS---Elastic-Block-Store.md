@@ -42,7 +42,7 @@ Review - http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html
 * Sum - total number of bytes transferred.  
 * Average - size of each I/O op during a time period.
 
-| Metric               | Units         |  
+| Metric               | Units         |       |
 |:---------------------|:--------------|:------|
 | VolumeReadOps        |               |       | 
 | VolumeWriteOps       |               |       | 
@@ -57,8 +57,8 @@ Review - http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html
 
 | Metric               | Units         |       |
 |:---------------------|:--------------|:------|
-| VolumeIdleTime       | Seconds       |       | 
-* Period of time when no read or write ops were submitted.
+| VolumeIdleTime       | Seconds       |       |
+* Period of time when no read or write ops were submitted. |
 
 | Metric               | Units         | Important for Exam | 
 |:---------------------|:--------------|:------|
