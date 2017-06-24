@@ -26,8 +26,8 @@
   * Cannot be boot volume.
 
 # Pre-Warming EBS Volumes
-  * New Volumes do not need to be initialized (formerly known as pre-warming) any longer.
-  * Volumes restored from snapshots need to be pre-warmed.  You can do this by reading all blocks of data before using the new volume.
+  * New Volumes do not need to be initialized (formerly known as _initializing_) any longer.
+  * Volumes restored from snapshots need to be _initialized_.  You can do this by reading all blocks of data before using the new volume.
 
 Review - http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html
 
