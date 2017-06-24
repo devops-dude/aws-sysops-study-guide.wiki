@@ -49,13 +49,13 @@ Review - http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html
 * Total number of I/O ops in a specified period of time.  
 * Note - Divide this total by number of secs in that time period to get IOPS per second.
 
-| Metric               | Units         |  
+| Metric               | Units         |       |
 |:---------------------|:--------------|:------|
 | VolumeTotalReadTime  | Seconds       |       | 
 | VolumeTotalWriteTime | Seconds       |       |
 * Time spent by all completed operations.
 
-| Metric               | Units         |  
+| Metric               | Units         |       |
 |:---------------------|:--------------|:------|
 | VolumeIdleTime       | Seconds       |       | 
 * Period of time when no read or write ops were submitted.
@@ -66,13 +66,13 @@ Review - http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html
 * Number of read and write op requests waiting to be completed for a specific time.  
 * If this number is increasing it is a sign of high IOPS and you know to increase them.
 
-| Metric               | Units         |  
+| Metric               | Units         |       |
 |:---------------------|:--------------|:------|
 | VolumeThroughputPercentage | Percentage |    | 
 * IOPS Only - The percentage of I/O ops per second delivered out of the total provisioned for a volume. 
 * Note - During a write, if there are other pending requests in a minute the metric will be 100%.  A volume's I/O performance may also become degreaded due to an action you have taken (a snapshot, running on a non-ebs optimized instance, accessing data for the first time).
 
-| Metric               | Units         | 
+| Metric               | Units         |       |
 |:---------------------|:--------------|:------|
 | VolumeConsumedReadWriteOps |          |     | IOPS Only - Total amount of read and writes consumed in a period of time.  Normally to 256k capacity units.  I/O operations less than 256K count as 1 consumed IOPS.  A standard I/O op is 256k.  1024K would be 4 IOPS.
 
