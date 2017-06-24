@@ -38,9 +38,9 @@ Review - http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html
 | :--------------------|:--------------|:------|
 | VolumeReadBytes      | Bytes         |       | 
 | VolumeWriteBytes     | Bytes                 |       
-| Info on I/O ops in a specified period of time.  
-| Sum - total number of bytes transferred.  
-| Average - Avg size of each I/O op during a time period.
+* Info on I/O ops in a specified period of time.  
+* Sum - total number of bytes transferred.  
+* Average - size of each I/O op during a time period.
 
 | Metric               | Units         | Exam? | 
 |:---------------------|:--------------|:------|
