@@ -17,12 +17,12 @@
 # Status Checks
 
 ## System Status Checks 
-These checks monitor the _**physical**_ AWS systems required for an instance and ensure they are functioning properly.  
+These checks monitor the _**physical**_ AWS systems required for an instance and ensure they are functioning properly.  You can not simulate an event with these checks.
 
 Exam - To resolve system issues stop and start the VM.  It will relaunch on a new physical host.
 
 ## Instance Status Checks 
-These checks monitor _**VM**_ software and network configuration for an instance.
+These checks monitor _**VM**_ software and network configuration for an instance.  You could trigger an event with these checks.
 
 Exam - Troubleshoot by rebooting the instance or make modifications in your operating system.
 
