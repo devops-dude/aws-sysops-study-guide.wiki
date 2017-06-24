@@ -1,4 +1,4 @@
-Below are AWS study topics for this guide:
+# Monitoring Metrics and, Analytics
 
 * [Cloudwatch](https://github.com/devops-dude/aws-sysops-study-guide/wiki/CloudWatch)
 * [Monitoring EBS - Elastic Block Store](https://github.com/devops-dude/aws-sysops-study-guide/wiki/EBS---Elastic-Block-Store)
