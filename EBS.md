@@ -39,6 +39,9 @@ Review - http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html
   * **VolumeReadOps** / **VolumeWriteOps** - Total number of I/O ops in a specified period of time.
     * Note - Divide this total by number of secs in that time period to get IOPS per second.
 ---  
-  * **VolumeTotalReadTime** / **VolumeTotalWriteTime** - 
+  * **VolumeTotalReadTime** / **VolumeTotalWriteTime** - Time in seconds spent by all ops that completed.
 ---  
-  * **VolumeIdleTime**
+  * **VolumeIdleTime** - Total number of seconds in a period of time when no read or write ops were submitted.
+---
+    ** NOTE - IMPORTANT EXAM KNOWLEDGE     
+  * **VolumeQueueLength** - Number of read and write op requests waiting to be completed for a specific time.  If this number is increasing it is a sign of high IOPS and you know to increase them.
