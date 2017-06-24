@@ -8,3 +8,4 @@
 * [Monitoring ELB - Elastic Load Balancer](https://github.com/devops-dude/aws-sysops-study-guide/wiki/ELB-Monitoring)
 * [Monitoring Elasticache](https://github.com/devops-dude/aws-sysops-study-guide/wiki/Elasticache-Monitoring)
 
+## High Availability
