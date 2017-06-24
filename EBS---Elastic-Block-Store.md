@@ -44,8 +44,8 @@ Review - http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html
 
 | Metric               | Units         |       |
 |:---------------------|:--------------|:------|
-| VolumeReadOps        |               |       | 
-| VolumeWriteOps       |               |       | 
+| VolumeReadOps        | Count         |       | 
+| VolumeWriteOps       | Count         |       | 
 * Total number of I/O ops in a specified period of time.  
 * Note - Divide this total by number of secs in that time period to get IOPS per second.
 
@@ -74,7 +74,7 @@ Review - http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html
 
 | Metric               | Units         |       |
 |:---------------------|:--------------|:------|
-| VolumeConsumedReadWriteOps |          |     | 
+| VolumeConsumedReadWriteOps | Count         |     | 
 * IOPS Only - The total amount of read and write operations (normalized to 256K capacity units) consumed in a specified period of time.
 * I/O operations that are smaller than 256K each count as 1 consumed IOPS. I/O operations that are larger than 256K are counted in 256K capacity units. For example, a 1024K I/O would count as 4 consumed IOPS.
 
