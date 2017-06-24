@@ -74,7 +74,12 @@ Review - http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html
 
 | Metric               | Units         |       |
 |:---------------------|:--------------|:------|
-| VolumeConsumedReadWriteOps |          |     | IOPS Only - Total amount of read and writes consumed in a period of time.  Normally to 256k capacity units.  I/O operations less than 256K count as 1 consumed IOPS.  A standard I/O op is 256k.  1024K would be 4 IOPS.
+| VolumeConsumedReadWriteOps |          |     | 
+* IOPS Only - The total amount of read and write operations (normalized to 256K capacity units) consumed in a specified period of time.
+* I/O operations that are smaller than 256K each count as 1 consumed IOPS. I/O operations that are larger than 256K are counted in 256K capacity units. For example, a 1024K I/O would count as 4 consumed IOPS.
+
+
+
 
           
 # Volume Statuses  
