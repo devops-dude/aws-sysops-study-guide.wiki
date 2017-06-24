@@ -54,7 +54,7 @@ Review - http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html
 ---
           
 # Volume Statuses  
-     NOTE - IMPORTANT EXAM KNOWLEDGE
+     NOTE - IMPORTANT EXAM KNOWLEDGE (Know the difference between warning and impaired)
 
 | Volume Status     | I/O Enabled Status                        | I/O Performance Status (Prov. IOPS only)  |
 | ------------------|:-----------------------------------------:| -----------------------------------------:|
