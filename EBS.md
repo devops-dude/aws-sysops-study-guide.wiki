@@ -47,10 +47,10 @@ Review - http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html
      NOTE - IMPORTANT EXAM KNOWLEDGE     
   * **VolumeQueueLength** - Number of read and write op requests waiting to be completed for a specific time.  If this number is increasing it is a sign of high IOPS and you know to increase them.
 ---
-  * **VolumeThroughputPercentage** (IOPS ONLY) The percentage of I/O ops per second delivered out of the total provisioned for a volume.    
+  * **VolumeThroughputPercentage** (IOPS ONLY) - The percentage of I/O ops per second delivered out of the total provisioned for a volume.    
   Note - During a write, if there are other pending requests in a minute the metric will be 100%.  A volume's I/O performance may also become degreaded due to an action you have taken (a snapshot, running on a non-ebs optimized instance, accessing data for the first time).    
 ---
-  * **VolumeConsumedReadWriteOps** (IOPS ONLY) Total amount of read and writes consumed in a period of time.  Normally to 256k capacity units.  I/O operations less than 256K count as 1 consumed IOPS.  A standard I/O op is 256k.  1024K would be 4 IOPS.
+  * **VolumeConsumedReadWriteOps** (IOPS ONLY) - Total amount of read and writes consumed in a period of time.  Normally to 256k capacity units.  I/O operations less than 256K count as 1 consumed IOPS.  A standard I/O op is 256k.  1024K would be 4 IOPS.
 ---
           
 # Volume Statuses  
