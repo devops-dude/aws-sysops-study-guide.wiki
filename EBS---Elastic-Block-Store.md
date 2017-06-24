@@ -38,12 +38,25 @@ Review - http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html
 | :--------------------|:--------------|:------|
 | VolumeReadBytes      | Bytes         |       | 
 | VolumeWriteBytes     | Bytes                 |       
-Info on I/O ops in a specified period of time.  Sum - total number of bytes transferred.  Average - Avg size of each I/O op during a time period.
+| Info on I/O ops in a specified period of time.  
+| Sum - total number of bytes transferred.  
+| Average - Avg size of each I/O op during a time period.
 
-| VolumeReadOps        |               |       | Total number of I/O ops in a specified period of time.  Note - Divide this total by number of secs in that time period to get IOPS per second.
-| VolumeWriteOps       |               |       | See Above.
-| VolumeTotalReadTime  | Seconds       |       | Time spent by all completed operations.
-| VolumeTotalWriteTime | Seconds       |       | See Above.
+| Metric               | Units         | Exam? | 
+|:---------------------|:--------------|:------|
+| VolumeReadOps        |               |       | 
+| VolumeWriteOps       |               |       | 
+| Total number of I/O ops in a specified period of time.  
+| Note - Divide this total by number of secs in that time period to get IOPS per second.
+
+| Metric               | Units         | Exam? | 
+|:---------------------|:--------------|:------|
+| VolumeTotalReadTime  | Seconds       |       | 
+| VolumeTotalWriteTime | Seconds       |       |
+| Time spent by all completed operations.
+
+| Metric               | Units         | Exam? | 
+|:---------------------|:--------------|:------|
 | VolumeIdleTime       | Seconds       |       | Period of time when no read or write ops were submitted.
 | VolumeQueueLength    | Count         | YES   | Number of read and write op requests waiting to be completed for a specific time.  If this number is increasing it is a sign of high IOPS and you know to increase them.
 | VolumeThroughputPercentage | Percentage |    | IOPS Only - The percentage of I/O ops per second delivered out of the total provisioned for a volume. Note - During a write, if there are other pending requests in a minute the metric will be 100%.  A volume's I/O performance may also become degreaded due to an action you have taken (a snapshot, running on a non-ebs optimized instance, accessing data for the first time).
