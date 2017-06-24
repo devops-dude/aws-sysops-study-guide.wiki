@@ -58,7 +58,7 @@ Review - http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html
 
 | Volume Status     | I/O Enabled Status                        | I/O Performance Status (Prov. IOPS only)  |
 | ------------------|:-----------------------------------------:| -----------------------------------------:|
-| ok                | Enabled (I/O Enabled or I/O Auto-Enabled) | Normal |
-| **warning**           | Enabled (I/O Enabled or I/O Auto-Enabled) | **Degraded or Severely Degraded**
-| **impaired**          | Disabled (offline and pending recovery or waiting for user enable) | **Stalled or Not Available** |
+| ok                | Enabled (I/O Enabled or I/O Auto-Enabled) | Normal                                    |
+| **warning**       | Enabled (I/O Enabled or I/O Auto-Enabled) | **Degraded or Severely Degraded**
+| **impaired**      | Disabled (offline and pending recovery or waiting for user enable) | **Stalled or Not Available** |
 | insufficient-data | Insufficient Data                                                  | Insufficient Data |
