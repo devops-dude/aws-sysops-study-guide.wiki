@@ -5,7 +5,7 @@
 | BinLogDiskUsage     | Bytes         |       | Binary log size on master.  Applies to read-replicas.   
 | CPUUtilization      | Percent       |       | Percentage of CPU Utilization.
 | DatabaseConnections | Count         | Yes   | Number of DB connections in use.
-| DiskQueueDepth      | Count         | Yes   | Outstanding IOs waiting to access disk.
+| DiskQueueDepth      | Count         | Yes   | Outstanding IOs waiting to access disk. You want this to stay at Zero.  It is a sign you need to upgrade or maybe use read replicas.
 | FreeableMemory      | Bytes         |       | Available RAM. 
 | FreeStorageSpace    | Bytes         | Yes   | Available Storage Space.
 | ReplicaLag (Seconds)| Seconds       | Yes   | ReadRep lag - MySQL PgSQL and MariaDB.
