@@ -18,5 +18,3 @@
 | WriteThroughput           | Bytes/Second |     | Average number of bytes written to from disk per second.
 | NetworkReceiveThroughput  | Bytes/Second |     | The incoming (Receive) network traffic on the DB instance.
 | NetworkTransmitThroughput | Bytes/Second |     | The outgoing (Transmit) network traffic on the DB instance.
-
-# RDS Cloudwatch Events
