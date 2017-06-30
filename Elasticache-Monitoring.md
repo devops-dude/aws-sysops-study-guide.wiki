@@ -23,3 +23,20 @@ Example:
 
 ### Redis
 No SwapUsage metric, instead use reserved-memory.
+
+## Evictions
+An eviction occurs when a new item is added to cache and an old item must be removed due to lack of free space.
+
+### Memcached
+* No threshold - Choose one based on your app.
+* Either add more memory (scale up) to the nodes or add more nodes (scale out).
+
+### Redis
+* No threshold - Choose one based on your app.
+* You can only add read replicas (Scale Out)
+
+## Concurrent Connections
+* No threshold - Choose one based on your app.
+* If there is a large sustained spike in concurrent connections it can be either:
+  * A large traffic spike OR
+  * You application is not releasing connection like it should.
