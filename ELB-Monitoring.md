@@ -12,3 +12,6 @@ The ELB will only report metrics if there is traffic.  It reports in 60 second i
 | Latency            | Avg  | |
 | HTTPCode_ELB_4xx   | Sum  | |
 | HTTPCode_ELB_5xx   | Sum  | |
+| BackEndConnectionErrors | Sum | |
+| SurgeQueueLength | Max | Pending Requests |
+| SpillOverCount | Sum | Rejected due to queue being full. |
