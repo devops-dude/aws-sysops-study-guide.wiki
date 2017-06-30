@@ -7,5 +7,6 @@
 * [Monitoring RDS - Relational Database Service](https://github.com/devops-dude/aws-sysops-study-guide/wiki/RDS-Monitoring)
 * [Monitoring ELB - Elastic Load Balancer](https://github.com/devops-dude/aws-sysops-study-guide/wiki/ELB-Monitoring)
 * [Monitoring Elasticache](https://github.com/devops-dude/aws-sysops-study-guide/wiki/Elasticache-Monitoring)
+* [Centralized Monitoring](https://github.com/devops-dude/aws-sysops-study-guide/wiki/Centralized-Monitoring)
 
 ## High Availability
