@@ -13,3 +13,19 @@
 * Always use a strong and complex password on the root account.
 
 * Paying account should be used for billing purposes only.  Do not deploy resources in the paying account.
+
+* You can setup billing alerts in the paying account to all linked accounts.
+
+* You can still setup billing alerts on the linked accounts as well.
+
+* You are limited to 20 linked accounts but, can request more.
+
+## Cloud Trail
+
+* Per AWS account and enabled per region.
+
+* You can consolidate logs in an S3 bucket 
+
+  * Turn on CloudTrail in the paying account.
+  * Create a policy that allows cross account bucket access.
+  * Turn on CloudTrail in the other accounts and use logs in the S3 bucket paying account.
