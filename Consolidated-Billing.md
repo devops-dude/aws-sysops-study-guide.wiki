@@ -29,3 +29,11 @@
   * Turn on CloudTrail in the paying account.
   * Create a policy that allows cross account bucket access.
   * Turn on CloudTrail in the other accounts and use logs in the S3 bucket paying account.
+
+# Exam Tips
+
+* Consolidated billing allows you to get volume discounts on all of your accounts.
+
+* Unused Reserve instances are applied against all EC2 instances in your group.
+
+* CloudTrail is on a per region and per account basis but, can be aggregated to a single bucket in a paying account.
